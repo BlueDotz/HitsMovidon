@@ -182,6 +182,53 @@ RAW = """
 2022|Rosalía|Saoko|pop
 2022|Rosalía|Bizcochito|pop
 2025|Rosalía|Berghain|pop
+1987|Los Ronaldos|Adiós papá|pop
+1989|La Frontera|El límite|pop
+1987|Danza Invisible|Sabor de amor|pop
+1988|La Guardia|Mil calles llevan hacia ti|pop
+1983|Olé Olé|No controles|pop
+1987|Tino Casal|Eloise|pop
+1989|Luz Casal|No me importa nada|pop
+1999|Joaquín Sabina|19 días y 500 noches|pop
+1982|Miguel Ríos|Bienvenidos|pop
+1982|Siniestro Total|Bailaré sobre tu tumba|pop
+1982|La Mode|Aquella canción de Roxy|pop
+1982|Aviador Dro|Selector de frecuencias|pop
+1985|Los Nikis|El imperio contraataca|pop
+1985|Objetivo Birmania|Los amigos de mis amigas son mis amigos|pop
+1985|Nacha Pop|Grité una noche|pop
+1988|Los Inhumanos|Qué difícil es hacer el amor en un Simca 1000|pop
+1989|Los Refrescos|Aquí no hay playa|pop
+1986|Vicky Larraz|Bravo Samurai|pop
+1982|Barón Rojo|Los rockeros van al infierno|pop
+1981|Obús|Va a estallar el obús|pop
+1979|Burning|Mueve tus caderas|pop
+1981|Azul y Negro|Me estoy volviendo loco|pop
+1994|Antonio Vega|El sitio de mi recreo|pop
+1998|Manolo García|Pájaros de barro|pop
+1999|Enrique Bunbury|Infinito|pop
+1992|Mikel Erentxun|A un minuto de ti|pop
+1990|Cómplices|Es por ti|pop
+1998|La Oreja de Van Gogh|El 28|pop
+1998|Amaral|Rosita|pop
+2000|El Canto del Loco|Pequeñita|pop
+1997|Los Piratas|Promesas que no valen nada|indie
+2000|Los Planetas|Un buen día|indie
+1996|Extremoduro|So payaso|pop
+1992|Platero y Tú|El roce de tu cuerpo|pop
+2001|Fito & Fitipaldis|Rojitas las orejas|pop
+1989|Seguridad Social|Chiquilla|pop
+1982|Los Suaves|Dolores se llamaba Lola|pop
+1986|Barricada|No hay tregua|pop
+1994|Reincidentes|Vicio|pop
+2002|M Clan|Llamando a la Tierra|pop
+1993|Revólver|El roce de tu piel|pop
+1990|Tam Tam Go!|Atrapados en la red|pop
+1991|OBK|Historias de amor|pop
+1997|Ana Torroja|A contratiempo|pop
+1994|Antonio Flores|Siete vidas|pop
+1992|Rosario Flores|Mi gato|pop
+1994|Camela|Sueños inalcanzables|pop
 """
 
 # Artistas que cuentan como "indie y nuevas voces" aunque vengan de otra lista.
