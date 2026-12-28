@@ -1,0 +1,16 @@
+{
+  "name": "HitsMovidón",
+  "short_name": "HitsMovidón",
+  "description": "Juego de líneas temporales con éxitos del pop español desde 1980",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06171b",
+  "theme_color": "#06171b",
+  "lang": "es",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
